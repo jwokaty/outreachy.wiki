@@ -1,6 +1,6 @@
 # Project Details
 
-_The following questions and prompts have been taken from outreachy.org. Mentors can submit project proposals at https://www.outreachy.org/communities/cfp/bioconductor/ after the communication application is submitted by a coordinator._
+_The following questions and prompts have been taken from outreachy.org. Mentors can submit project proposals at https://www.outreachy.org/communities/cfp/bioconductor/ after the community application is submitted by a coordinator._
 
 _Background reading:_
 * [faq](https://www.outreachy.org/mentor/mentor-faq/)
