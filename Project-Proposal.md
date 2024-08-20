@@ -1,20 +1,20 @@
 # Project Details
 
-_The following questions and prompts have been taken from outreachy.org. Mentors can submit project proposals at https://www.outreachy.org/communities/cfp/bioconductor/ after the community application is submitted by a coordinator._
+The following questions and prompts have been taken from outreachy.org. Mentors can submit project proposals at https://www.outreachy.org/communities/cfp/bioconductor/ after the community application is submitted by a coordinator.
 
-_Background reading:_
+Background reading:
 * [faq](https://www.outreachy.org/mentor/mentor-faq/)
 * [Mentor duties](https://www.outreachy.org/mentor/#mentor)
 * [good project tips](https://www.outreachy.org/mentor/mentor-faq/#define-a-project)
 * [mentor contract](https://www.outreachy.org/generic-mentor-contract-export/)
 
-_For projects with multiple mentors:_
-_* if they mentor the same project, one mentor should submit the proposal then co-mentors can sign up to mentor the project_
-_* if they mentor different parts of the project, each part should be taken as a separate project requiring separate project proposals_
+For projects with multiple mentors:
+* if they mentor the same project, one mentor should submit the proposal then co-mentors can sign up to mentor the project
+* if they mentor different parts of the project, each part should be taken as a separate project requiring separate project proposals
 
-_Note that the project proposal accomplishes 2 tasks:_
-_* provides information to the coordinators to determine if the project is a good fit for Outreachy_
-_* provides information displayed to prospective applicants during the contribution so that they can learn about your project, how to communicate with you and get help, how to make a contribution, and what skills are needed for success_
+The project proposal accomplishes 2 tasks:
+* provides information to the coordinators to determine if the project is a good fit for Outreachy
+* provides information displayed to prospective applicants during the contribution so that they can learn about your project, how to communicate with you and get help, how to make a contribution, and what skills are needed for success (These will be marked with **.)
 
 ## Required Internship Project Details
 
@@ -32,11 +32,11 @@ How long has your team been accepting publicly submitted contributions?
 
 ###  How many regular contributors does your team have? 
 
-###  Project short title: 
+###  Project short title**
 
 Short title for this internship project proposal. This should be 100 characters or less, starting with a verb like "Create", "Improve", "Extend", "Survey", "Document", etc. Assume the applicant has never heard of your technology before and keep it simple. The short title will be used in your project page URL, so keep it short.
 
-### Long description: 
+### Long description**
 Description of the internship project.
 
 Please do not place educational restrictions (such as needing a degree) on this project. Outreachy applicants are judged on their demonstrated skills, not on their educational background. If your project requires knowledge that would normally be learned during a degree, your project contribution tasks should test applicants for that knowledge.
@@ -45,13 +45,13 @@ You should exclude applicant skills and communication channels. Those will be ad
 
 You should also exclude discussion of internship tasks, internship benefits, repository URLs, issue tracker URLs, newcomer tags, or application period contribution tasks. Those are collected in the optional fields below.
 
-### Minimum system requirements: 
+### Minimum system requirements** 
 
 What are the minimum computer requirements to contribute to this project during the application period? Examples: Operating system, CPU, memory, and hard drive space.
 
 Many Outreachy applicants have older laptops. Many of them are working with ten year old systems (e.g. 1.6 GHz dual core with 2 GB of RAM). Please evaluate whether your project could better support contributors with older systems.
 
-###  How can applicants make a contribution to your project? 
+###  How can applicants make a contribution to your project?**
 
 Instructions for how applicants can make contributions during the Outreachy application period.
 
@@ -59,32 +59,34 @@ Make sure to include links to getting started tutorials or documentation, how ap
 
 ## Optional Internship Project Details
 
-### Repository:
+### Repository**
 (Optional) URL for your team's repository or contribution mechanism
 
-### Issue tracker:
+### Issue tracker**
 (Optional) URL for your team's issue tracker
 
-###  Newcomer issue tag: 
+###  Newcomer issue tag**
 (Optional) What tag is used for newcomer-friendly issues for your team or for this internship project? Please use a tag and not a URL.
 
-### Intern tasks:
+### Intern tasks**
 (Optional) Description of possible internship tasks. What smaller tasks will they start on? What is the main task or tasks for the internship? Do you have any optional stretch goals?
 
-### Intern benefits:
+### Intern benefits
 
 (Optional) How will the intern benefit from working with your team on this project? Imagine you're pitching this internship to a promising candidate. What would you say to convince them to apply? For example, what technical and non-technical skills will they learn from working on this project? How will this help them further their career in open source?
 
-### Community benefits:
-(Optional) How will this internship project benefit the FOSS community that is funding it?
-Unapproved license description:
+### Community benefits
 
-### (Optional) If this Outreachy internship project will be released under a license that is not an OSI-approved and FSF-approved license OR a Creative Commons license, please provide a description and links to the non-free licenses.
+(Optional) How will this internship project benefit the FOSS community that is funding it?
+
+### Unapproved license description:
+
+(Optional) If this Outreachy internship project will be released under a license that is not an OSI-approved and FSF-approved license OR a Creative Commons license, please provide a description and links to the non-free licenses.
 
 ### Proprietary software description:
 (Optional) If this internship project furthers the interests of proprietary software, please explain.
 
-### Accepting New Contributors?
+### Accepting New Contributors?**
 
 If you have many strong applicants who completed a contribution, you may want to close your project to new contributors. Remember that the goal of Outreachy is to select a strong intern. Closing your project to new contributors will help applicants who are searching for a new project to contribute to.
 
@@ -122,7 +124,7 @@ Your employer will not be displayed to Outreachy applicants.
 #### Have you been a mentor for Outreachy before?
 Outreachy welcomes first time mentors, but this information allows the coordinator and other mentors to provide extra help to new mentors.
 
-#### What is your mentorship style?
+#### What is your mentorship style?**
 Do you prefer short daily standups, longer weekly reports, or informal progress reports? Are you willing to try pair programming when your intern gets stuck? Do you like talking over video chat or answering questions via email? Give the applicants a sense of what it will be like to work with you during the internship.
 
 #### How long have you been a contributor on this team?
@@ -133,11 +135,11 @@ A community can be comprised of many different teams that each work on separate 
 #### What contributions have you made to this team and this community?
 If none, what contributions have you made to other FOSS communities?
 
-#### What is your username on the team communication channel?
+#### What is your username on the team communication channel?**
 
-#### What is your username on the team communication channel? (This information will be shared with applicants.)
+#### What is your username on the team communication channel? (This information will be shared with applicants.)**
 
-# Add Project Skills
+# Add Project Skills**
 
 _Note: Multiple skills can be listed. Only one is listed here._
 
@@ -161,7 +163,7 @@ Please do NOT list educational restrictions (such as needing a university degree
 
 Please do NOT require or prefer applicants that have previously contributed to your community. Each Outreachy applicant must have a fair chance to be selected as your intern. Requiring applicants to have contributed to your community means you are limiting opportunities for people who have not networked with your community. It also means your applicant pool will reflect whatever diversity (or lack thereof) your community already has.
 
-### Project Skill
+### Project Skill**
 
 #### Skill name: <select the best match from a list>
 
@@ -185,7 +187,7 @@ Choose this carefully! Many Outreachy applicants only apply to a project if they
 * Preferred: Mentors will prefer applicants who have this skill
 * Required: Mentors will only accept applicants who have this skill as an intern
 
-# Add Project Communication Channels
+# Add Project Communication Channels**
 
 _Note: Multiple channels can be listed. Only one is listed here. If you using the Bioconductor community Slack, please provide specific questions for applicants to join the channels you will use to discuss your project. Applicants sometimes are not aware that `#general` is for the entire Bioconductor community and it may be confusing because they may contribute to multiple projects with various modes of communication. Additionally, there is an #outreachy channel that you're welcome to join and use._
 
